@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SLYNET AG - PowerShell Scripts & Automation Projects Index">
+    <meta name="author" content="SLYNET AG">
+    <title>SLYNET AG - PowerShell Scripts & Automation Projects</title>
+    <style>
+        :root {
+            --primary-color: #0078d4;
+            --secondary-color: #106ebe;
+            --accent-color: #50e6ff;
+            --success-color: #107c10;
+            --warning-color: #ff8c00;
+            --danger-color: #d13438;
+            --dark-bg: #1e1e1e;
+            --card-bg: #2d2d2d;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --border-color: #3d3d3d;
+            --hover-bg: #3d3d3d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            padding: 40px 20px;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0, 120, 212, 0.3);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 30px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+
+        nav {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav a {
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 8px 16px;
+            background: var(--hover-bg);
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 120, 212, 0.4);
+        }
+
+        .category {
+            margin-bottom: 50px;
+        }
+
+        .category-header {
+            background: linear-gradient(90deg, var(--primary-color) 0%, transparent 100%);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .category-header h2 {
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(0, 120, 212, 0.3);
+            border-color: var(--primary-color);
+        }
+
+        .project-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-size: 1.4em;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        .project-title a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .project-title a:hover {
+            color: var(--primary-color);
+        }
+
+        .project-status {
+            background: var(--success-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            white-space: nowrap;
+        }
+
+        .project-status.experimental {
+            background: var(--warning-color);
+        }
+
+        .project-description {
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .project-features {
+            margin-bottom: 15px;
+        }
+
+        .project-features h4 {
+            color: var(--text-primary);
+            font-size: 0.95em;
+            margin-bottom: 8px;
+        }
+
+        .project-features ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-features li {
+            padding: 4px 0;
+            color: var(--text-secondary);
+            font-size: 0.9em;
+        }
+
+        .project-features li::before {
+            content: "▹ ";
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .tech-tag {
+            background: rgba(0, 120, 212, 0.2);
+            color: var(--accent-color);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            border: 1px solid rgba(80, 230, 255, 0.3);
+        }
+
+        .warning-box {
+            background: rgba(255, 140, 0, 0.1);
+            border-left: 4px solid var(--warning-color);
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 4px;
+        }
+
+        .warning-box::before {
+            content: "⚠️ ";
+            font-size: 1.2em;
+        }
+
+        .tech-overview {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border: 1px solid var(--border-color);
+        }
+
+        .tech-overview h2 {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .tech-item {
+            background: var(--hover-bg);
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tech-count {
+            background: var(--primary-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 120, 212, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-size: 1.5em;
+        }
+
+        .back-to-top:hover {
+            background: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+        }
+
+        .search-box {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 15px 20px;
+            background: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 120, 212, 0.2);
+        }
+
+        .search-box input::placeholder {
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 SLYNET AG</h1>
+            <div class="subtitle">PowerShell Scripts & Automation Projects</div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">26</div>
+                    <div class="stat-label">Projekte</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Kategorien</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">23</div>
+                    <div class="stat-label">PowerShell</div>
+                </div>
+            </div>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Projekte durchsuchen..." onkeyup="filterProjects()">
+        </div>
+
+        <nav>
+            <h2>📑 Kategorien</h2>
+            <ul>
+                <li><a href="#ad-identity">Active Directory & Identity</a></li>
+                <li><a href="#m365-teams">Microsoft 365 & Teams</a></li>
+                <li><a href="#monitoring">Monitoring & Maintenance</a></li>
+                <li><a href="#sysadmin">System Administration</a></li>
+                <li><a href="#file-data">File & Data Management</a></li>
+                <li><a href="#dev-utils">Development & Utilities</a></li>
+            </ul>
+        </nav>
+
+        <!-- Active Directory & Identity Management -->
+        <div class="category" id="ad-identity">
+            <div class="category-header">
+                <h2>🔐 Active Directory & Identity Management</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./ActiveDirectoryUpdate/README.md">ActiveDirectoryUpdate</a>
+                        </h3>
+                        <span class="project-status">v5.2</span>
+                    </div>
+                    <p class="project-description">
+                        Automatisiert die Active Directory-Benutzerverwaltung basierend auf CSV-Eingaben. Integriert
+                        Microsoft 365-Lizenzierung, Exchange Online-Postfächer und Gruppenmitgliedschaften mit
+                        zertifikatbasierter Authentifizierung.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>CSV-gesteuerte Benutzerverwaltung</li>
+                            <li>M365-Lizenzverwaltung</li>
+                            <li>Exchange Online-Integration</li>
+                            <li>Zertifikatbasierte Authentifizierung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Active Directory</span>
+                        <span class="tech-tag">Microsoft Graph</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./KrbtgtRotation/README.md">KrbtgtRotation</a></h3>
+                        <span class="project-status">v1.7</span>
+                    </div>
+                    <p class="project-description">
+                        Robustes PowerShell-Skript für die sichere Rotation des krbtgt-Kontopassworts in Active
+                        Directory zur Verhinderung von Golden Ticket-Angriffen.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Drei Betriebsmodi (Info, Simulation, Reset)</li>
+                            <li>Pre-Flight-Checks</li>
+                            <li>Passwort-Komplexitätsprüfung</li>
+                            <li>DC-Synchronisationsvalidierung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Active Directory</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./PermissionAuditing/README.md">PermissionAuditing</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        PowerShell-Tool zur Überprüfung effektiver Zugriffsrechte für Benutzer oder Gruppen auf
+                        Dateisystempfaden.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Effektive Rechte-Berechnung</li>
+                            <li>ACL-Inspektion</li>
+                            <li>SID-Übersetzung</li>
+                            <li>Access Denied Troubleshooting</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">NTFS</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Microsoft 365 & Teams -->
+        <div class="category" id="m365-teams">
+            <div class="category-header">
+                <h2>☁️ Microsoft 365 & Teams</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./TeamsTelephony/README.md">TeamsTelephony</a></h3>
+                        <span class="project-status">v2.0</span>
+                    </div>
+                    <p class="project-description">
+                        Umfassendes Tool zum Extrahieren und Dokumentieren von Microsoft Teams-Telefonie-Konfigurationen
+                        für Auditing und Migration.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Vollständiger Konfigurations-Export</li>
+                            <li>CSV- und Excel-Export</li>
+                            <li>Auto Attendants & Call Queues</li>
+                            <li>Direct Routing-Konfiguration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">MicrosoftTeams</span>
+                        <span class="tech-tag">Excel COM</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./TeamsHolidays/README.md">TeamsHolidays</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Verwaltung von Feiertagsplänen in Microsoft Teams für Auto Attendants und Call Queues.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Einzelne Feiertagserstellung</li>
+                            <li>Bulk-Import aus CSV</li>
+                            <li>Automatische Konfiguration</li>
+                            <li>Zeitzonen-Unterstützung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">MicrosoftTeams</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./MailboxConfig/README.md">MailboxConfig</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Konfiguriert Exchange Online-Postfächer auf die regionale Spracheinstellung Deutsch (Schweiz).
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Bulk-Operation für alle Postfächer</li>
+                            <li>Spracheinstellung de-CH</li>
+                            <li>Exchange Online-Integration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Exchange Online</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./SipCallConfig/README.md">SipCallConfig</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Konfigurationsskript für SipCall VoIP-Dienste mit Microsoft Teams Direct Routing.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Online Voice Routes</li>
+                            <li>PSTN Gateway-Konfiguration</li>
+                            <li>Wildcard-Nummernmuster</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">MicrosoftTeams</span>
+                        <span class="tech-tag">VoIP</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./Teams/README.md">Teams</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Skripte für die Verwaltung von Microsoft Teams-Konfigurationen, speziell für Ressourcenkonten.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Teams-Verbindung</li>
+                            <li>Ressourcenkonten-Verwaltung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">MicrosoftTeams</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monitoring & Maintenance -->
+        <div class="category" id="monitoring">
+            <div class="category-header">
+                <h2>📊 Monitoring & Maintenance</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./DNSChecker/README.md">DNSChecker</a></h3>
+                        <span class="project-status">v2.0</span>
+                    </div>
+                    <p class="project-description">
+                        Umfassendes DNS Security Audit Tool für detaillierte Sicherheitsanalysen von Domains.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>DNS-Konfigurationsprüfung (DNSSEC, CAA)</li>
+                            <li>E-Mail-Sicherheit (SPF, DKIM, DMARC)</li>
+                            <li>TLS/SSL-Zertifikate</li>
+                            <li>Sicherheitsbewertung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">DNS</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./PRTG_Maintenance/README.md">PRTG_Maintenance</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Skripte zur Verwaltung von Wartungsfenstern in PRTG Network Monitor.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Automatisches Sensor-Pausieren</li>
+                            <li>PRTG API-Integration</li>
+                            <li>PDQ Deploy-Fehlerbehandlung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">PRTG API</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./TemperatureMonitor/README.md">TemperatureMonitor</a></h3>
+                        <span class="project-status">v3.0</span>
+                    </div>
+                    <p class="project-description">
+                        Überwachung von Systemtemperaturen via WMI mit Schwellenwert-Alarmierung.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>WMI-Temperaturabfrage</li>
+                            <li>Kelvin-zu-Celsius-Konvertierung</li>
+                            <li>Schwellenwert-Prüfung (30°C)</li>
+                            <li>Alert-Ausgabe</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">WMI</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./PingPlotter/README.md">PingPlotter</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Kontinuierlicher Netzwerk-Konnektivitäts-Logger mit Zeitstempel.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>1-Sekunden-Intervall-Monitoring</li>
+                            <li>Zeitgestempelte Logs</li>
+                            <li>Antwortzeit-Messung</li>
+                            <li>Timeout-Erkennung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Networking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Administration -->
+        <div class="category" id="sysadmin">
+            <div class="category-header">
+                <h2>⚙️ System Administration</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./ServerConfiguration/README.md">ServerConfiguration</a></h3>
+                        <span class="project-status">Produktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Umfassendes PowerShell-Skript für automatisierte Windows-PC/Server-Bereitstellung
+                        (MT-Installer).
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Automatisierte Windows-Einrichtung</li>
+                            <li>Kundenspezifische Konfigurationen</li>
+                            <li>Software-Installation via Chocolatey</li>
+                            <li>System-Debloating</li>
+                            <li>Asset-Management via REST API</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Chocolatey</span>
+                        <span class="tech-tag">REST API</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./ServerAssessment/README.md">ServerAssessment</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Tools zur Bewertung von Server-Performance und Ressourcenauslastung.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Performance-Scoring (CPU, RAM, Commit)</li>
+                            <li>Qualitative Bewertung</li>
+                            <li>Detaillierte Metriken</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">WMI</span>
+                        <span class="tech-tag">CIM</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./WindowsUpdateHelpers/README.md">WindowsUpdateHelpers</a>
+                        </h3>
+                        <span class="project-status">v10</span>
+                    </div>
+                    <p class="project-description">
+                        Utilities für Windows 11-Upgrade auf nicht unterstützter Hardware.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>TPM 2.0-Bypass</li>
+                            <li>CPU-Kompatibilitäts-Bypass</li>
+                            <li>Toggle-Installation</li>
+                            <li>Auto-Elevation</li>
+                        </ul>
+                    </div>
+                    <div class="warning-box">
+                        Nutzung auf eigene Gefahr. Umgehung von Hardware-Anforderungen kann zu nicht unterstützten
+                        Konfigurationen führen.
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">CMD</span>
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">IFEO</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./WindowManagement/README.md">WindowManagement</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Tools zur Analyse und Verwaltung von Fensterpositionen in Windows.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Fenster-Enumeration</li>
+                            <li>Positions-Tracking</li>
+                            <li>Monitor-Erkennung</li>
+                            <li>Win32 API-Integration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Win32 API</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./Fenstersorter/README.md">Fenstersorter</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Window Management Automation für automatisierte Workspace-Einrichtung.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Umgebungserkennung (Home/Office/Mobile)</li>
+                            <li>Anwendungsstart</li>
+                            <li>Fensterpositionierung</li>
+                            <li>JSON-Konfiguration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Win32 API</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a
+                                href="./GeplanteHardwareAnpassung/README.md">GeplanteHardwareAnpassung</a></h3>
+                        <span class="project-status">v1.0</span>
+                    </div>
+                    <p class="project-description">
+                        Automatisiert die Dokumentation und Planung von Hardware-Anpassungen (RAM/CPU) für Cloudserver.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Interaktive Konfigurations-Abfrage</li>
+                            <li>Automatische Anleitungserstellung (MD)</li>
+                            <li>XML-Snippet Generierung für Tasks</li>
+                            <li>Kunden-Mailvorlagen</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">XML</span>
+                        <span class="tech-tag">Markdown</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- File & Data Management -->
+        <div class="category" id="file-data">
+            <div class="category-header">
+                <h2>📁 File & Data Management</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./PortaArchive/README.md">PortaArchive</a></h3>
+                        <span class="project-status">v3.4b</span>
+                    </div>
+                    <p class="project-description">
+                        Ausgeklügeltes Automatisierungsskript für die Archivierung von Projektdaten.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Inaktivitätserkennung (3 Jahre)</li>
+                            <li>Simulationsmodus (Dry Run)</li>
+                            <li>Sicherheitsprüfungen</li>
+                            <li>Robocopy-basierte Archivierung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Robocopy</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./DataExtraction_Roth/README.md">DataExtraction_Roth</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Web-Scraping-Tool zum Extrahieren von Mitarbeiterdaten von der Roth Gerüste-Website.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Web-Scraping</li>
+                            <li>JavaScript-Daten-Parsing</li>
+                            <li>CSV-Export</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Web Scraping</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Development & Utilities -->
+        <div class="category" id="dev-utils">
+            <div class="category-header">
+                <h2>🛠️ Development & Utilities</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./SoftwareDeployment/README.md">SoftwareDeployment</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Helper-Skripte zur Standardisierung der stillen Software-Installation.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Install-Msi & Install-Exe Wrapper</li>
+                            <li>Fehlerbehandlung</li>
+                            <li>Validierung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./NinjaUtils/README.md">NinjaUtils</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Utility-Skripte für NinjaRMM zur Überprüfung installierter Software-Versionen.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Winget-basierte Versionsprüfung</li>
+                            <li>Fortschrittsanzeige</li>
+                            <li>Tabellen-Ausgabe</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                        <span class="tech-tag">Winget</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./CodeFormatter/README.md">CodeFormatter</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        File Downloader Utility für das Herunterladen von Dateien von Webservern.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Rekursiver Download</li>
+                            <li>Automatische Ordnererstellung</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PowerShell</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./ManicTime/README.md">ManicTime</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Automatisierung des Exports von ManicTime-Tracking-Daten zu CSV.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Automatischer Export</li>
+                            <li>Datumsbasierte Dateinamen</li>
+                            <li>OneDrive-Integration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Batch</span>
+                        <span class="tech-tag">ManicTime CLI</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./Scratchpad/README.md">Scratchpad</a></h3>
+                        <span class="project-status experimental">Experimentell</span>
+                    </div>
+                    <p class="project-description">
+                        Temporäres Verzeichnis für Code-Snippets und schnelle Experimente.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Mixed</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title"><a href="./SlyInstaller%20Stick/README.md">SlyInstaller Stick</a></h3>
+                        <span class="project-status">Aktiv</span>
+                    </div>
+                    <p class="project-description">
+                        Repository für die Erstellung des bootfähigen USB-Sticks für Windows OS-Bereitstellung.
+                    </p>
+                    <div class="project-features">
+                        <h4>Hauptfunktionen:</h4>
+                        <ul>
+                            <li>Versionierte Installation Media</li>
+                            <li>Unbeaufsichtigte Installation</li>
+                            <li>Bootloader-Konfiguration</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Windows Installation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology Overview -->
+        <div class="tech-overview">
+            <h2>🏷️ Technologie-Übersicht</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <span>PowerShell</span>
+                    <span class="tech-count">23</span>
+                </div>
+                <div class="tech-item">
+                    <span>Microsoft 365/Teams</span>
+                    <span class="tech-count">5</span>
+                </div>
+                <div class="tech-item">
+                    <span>WMI/CIM</span>
+                    <span class="tech-count">3</span>
+                </div>
+                <div class="tech-item">
+                    <span>Win32 API</span>
+                    <span class="tech-count">2</span>
+                </div>
+                <div class="tech-item">
+                    <span>Active Directory</span>
+                    <span class="tech-count">2</span>
+                </div>
+                <div class="tech-item">
+                    <span>REST API</span>
+                    <span class="tech-count">2</span>
+                </div>
+                <div class="tech-item">
+                    <span>Exchange Online</span>
+                    <span class="tech-count">2</span>
+                </div>
+                <div class="tech-item">
+                    <span>Batch/CMD</span>
+                    <span class="tech-count">2</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>© 2024 SLYNET AG</strong></p>
+            <p>Letzte Aktualisierung: 30.11.2024</p>
+            <p style="margin-top: 10px; color: var(--text-secondary);">
+                📍 OneDrive Location: C:\Users\steph\OneDrive - SLYNET AG\Scripts\Projects
+            </p>
+        </footer>
+
+        <a href="#" class="back-to-top" title="Nach oben">↑</a>
+    </div>
+
+    <script>
+        // Search functionality
+        function filterProjects() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const projectCards = document.querySelectorAll('.project-card');
+
+            projectCards.forEach(card => {
+                const title = card.querySelector('.project-title').textContent.toLowerCase();
+                const description = card.querySelector('.project-description').textContent.toLowerCase();
+                const features = card.querySelector('.project-features')?.textContent.toLowerCase() || '';
+
+                if (title.includes(searchTerm) || description.includes(searchTerm) || features.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Back to top button visibility
+        const backToTop = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>

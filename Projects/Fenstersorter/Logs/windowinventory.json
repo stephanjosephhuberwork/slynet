@@ -1,0 +1,671 @@
+{
+  "office": {
+    "Captured": "2025-12-18T13:14:37",
+    "MonitorCount": 4,
+    "Monitors": [
+      {
+        "Index": 0,
+        "DeviceName": "\\\\.\\DISPLAY1",
+        "Bounds": {
+          "X": 3760,
+          "Y": 929,
+          "Width": 1536,
+          "Height": 864
+        },
+        "WorkingArea": {
+          "X": 3760,
+          "Y": 929,
+          "Width": 1536,
+          "Height": 864
+        },
+        "Windows": [
+          {
+            "Friendly": "Microsoft Teams",
+            "Title": "Chat | Jira Cloud | Microsoft Teams",
+            "Process": "ms-teams",
+            "PID": 17940,
+            "Hwnd": "0x20980",
+            "X": 3766,
+            "Y": 942,
+            "Width": 1275,
+            "Height": 845,
+            "MonitorIndex": 0,
+            "MonitorDeviceName": "\\\\.\\DISPLAY1"
+          },
+          {
+            "Friendly": "PRTG Desktop",
+            "Title": "Rechenzentrum (Kunden) - PRTG Desktop",
+            "Process": "prtgdesktop",
+            "PID": 22176,
+            "Hwnd": "0x10738",
+            "X": 5042,
+            "Y": 942,
+            "Width": 886,
+            "Height": 845,
+            "MonitorIndex": 0,
+            "MonitorDeviceName": "\\\\.\\DISPLAY1"
+          }
+        ]
+      },
+      {
+        "Index": 1,
+        "DeviceName": "\\\\.\\DISPLAY2",
+        "Bounds": {
+          "X": 0,
+          "Y": 0,
+          "Width": 2560,
+          "Height": 1440
+        },
+        "WorkingArea": {
+          "X": 0,
+          "Y": 0,
+          "Width": 2560,
+          "Height": 1392
+        },
+        "Windows": [
+          {
+            "Friendly": "Microsoft.CmdPal.UI",
+            "Title": "Befehlspalette",
+            "Process": "Microsoft.CmdPal.UI",
+            "PID": 18076,
+            "Hwnd": "0x90548",
+            "X": 880,
+            "Y": 456,
+            "Width": 800,
+            "Height": 480,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "TextInputHost",
+            "Title": "Windows-Eingabeerfahrung",
+            "Process": "TextInputHost",
+            "PID": 20220,
+            "Hwnd": "0x3007a",
+            "X": 0,
+            "Y": 0,
+            "Width": 2560,
+            "Height": 1440,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "WindowsTerminal",
+            "Title": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+            "Process": "WindowsTerminal",
+            "PID": 11608,
+            "Hwnd": "0x200ca",
+            "X": 0,
+            "Y": 1412,
+            "Width": 160,
+            "Height": 28,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          }
+        ]
+      },
+      {
+        "Index": 2,
+        "DeviceName": "\\\\.\\DISPLAY3",
+        "Bounds": {
+          "X": -2560,
+          "Y": 0,
+          "Width": 2560,
+          "Height": 1440
+        },
+        "WorkingArea": {
+          "X": -2560,
+          "Y": 0,
+          "Width": 2560,
+          "Height": 1440
+        },
+        "Windows": [
+          {
+            "Friendly": "ksnip",
+            "Title": "ksnip",
+            "Process": "ksnip",
+            "PID": 5264,
+            "Hwnd": "0x10818",
+            "X": -2551,
+            "Y": 1033,
+            "Width": 777,
+            "Height": 398,
+            "MonitorIndex": 2,
+            "MonitorDeviceName": "\\\\.\\DISPLAY3"
+          },
+          {
+            "Friendly": "M365Copilot",
+            "Title": "Microsoft 365 Copilot",
+            "Process": "M365Copilot",
+            "PID": 23504,
+            "Hwnd": "0x107e8",
+            "X": -2550,
+            "Y": 345,
+            "Width": 775,
+            "Height": 678,
+            "MonitorIndex": 2,
+            "MonitorDeviceName": "\\\\.\\DISPLAY3"
+          },
+          {
+            "Friendly": "Edge",
+            "Title": "Operations Support Dashboard - Jira Service Management und 1 weitere Seite - Geschäftlich – Microsoft​ Edge",
+            "Process": "msedge",
+            "PID": 23036,
+            "Hwnd": "0x10882",
+            "X": -1772,
+            "Y": 16,
+            "Width": 1763,
+            "Height": 1415,
+            "MonitorIndex": 2,
+            "MonitorDeviceName": "\\\\.\\DISPLAY3"
+          },
+          {
+            "Friendly": "Notepad++",
+            "Title": "neu 1 - Notepad++",
+            "Process": "notepad++",
+            "PID": 23156,
+            "Hwnd": "0xb05a4",
+            "X": -2551,
+            "Y": 16,
+            "Width": 777,
+            "Height": 320,
+            "MonitorIndex": 2,
+            "MonitorDeviceName": "\\\\.\\DISPLAY3"
+          },
+          {
+            "Friendly": "Outlook",
+            "Title": "2 Erinnerung(en)",
+            "Process": "OUTLOOK",
+            "PID": 21680,
+            "Hwnd": "0x409fa",
+            "X": -2551,
+            "Y": 16,
+            "Width": 777,
+            "Height": 320,
+            "MonitorIndex": 2,
+            "MonitorDeviceName": "\\\\.\\DISPLAY3"
+          }
+        ]
+      },
+      {
+        "Index": 3,
+        "DeviceName": "\\\\.\\DISPLAY4",
+        "Bounds": {
+          "X": 2560,
+          "Y": 0,
+          "Width": 1200,
+          "Height": 1920
+        },
+        "WorkingArea": {
+          "X": 2560,
+          "Y": 0,
+          "Width": 1200,
+          "Height": 1920
+        },
+        "Windows": []
+      }
+    ],
+    "WindowsFlat": [
+      {
+        "Friendly": "ksnip",
+        "Title": "ksnip",
+        "Process": "ksnip",
+        "PID": 5264,
+        "Hwnd": "0x10818",
+        "X": -2551,
+        "Y": 1033,
+        "Width": 777,
+        "Height": 398,
+        "MonitorIndex": 2,
+        "MonitorDeviceName": "\\\\.\\DISPLAY3"
+      },
+      {
+        "Friendly": "M365Copilot",
+        "Title": "Microsoft 365 Copilot",
+        "Process": "M365Copilot",
+        "PID": 23504,
+        "Hwnd": "0x107e8",
+        "X": -2550,
+        "Y": 345,
+        "Width": 775,
+        "Height": 678,
+        "MonitorIndex": 2,
+        "MonitorDeviceName": "\\\\.\\DISPLAY3"
+      },
+      {
+        "Friendly": "Microsoft.CmdPal.UI",
+        "Title": "Befehlspalette",
+        "Process": "Microsoft.CmdPal.UI",
+        "PID": 18076,
+        "Hwnd": "0x90548",
+        "X": 880,
+        "Y": 456,
+        "Width": 800,
+        "Height": 480,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "Microsoft Teams",
+        "Title": "Chat | Jira Cloud | Microsoft Teams",
+        "Process": "ms-teams",
+        "PID": 17940,
+        "Hwnd": "0x20980",
+        "X": 3766,
+        "Y": 942,
+        "Width": 1275,
+        "Height": 845,
+        "MonitorIndex": 0,
+        "MonitorDeviceName": "\\\\.\\DISPLAY1"
+      },
+      {
+        "Friendly": "Edge",
+        "Title": "Operations Support Dashboard - Jira Service Management und 1 weitere Seite - Geschäftlich – Microsoft​ Edge",
+        "Process": "msedge",
+        "PID": 23036,
+        "Hwnd": "0x10882",
+        "X": -1772,
+        "Y": 16,
+        "Width": 1763,
+        "Height": 1415,
+        "MonitorIndex": 2,
+        "MonitorDeviceName": "\\\\.\\DISPLAY3"
+      },
+      {
+        "Friendly": "Notepad++",
+        "Title": "neu 1 - Notepad++",
+        "Process": "notepad++",
+        "PID": 23156,
+        "Hwnd": "0xb05a4",
+        "X": -2551,
+        "Y": 16,
+        "Width": 777,
+        "Height": 320,
+        "MonitorIndex": 2,
+        "MonitorDeviceName": "\\\\.\\DISPLAY3"
+      },
+      {
+        "Friendly": "Outlook",
+        "Title": "2 Erinnerung(en)",
+        "Process": "OUTLOOK",
+        "PID": 21680,
+        "Hwnd": "0x409fa",
+        "X": -2551,
+        "Y": 16,
+        "Width": 777,
+        "Height": 320,
+        "MonitorIndex": 2,
+        "MonitorDeviceName": "\\\\.\\DISPLAY3"
+      },
+      {
+        "Friendly": "PRTG Desktop",
+        "Title": "Rechenzentrum (Kunden) - PRTG Desktop",
+        "Process": "prtgdesktop",
+        "PID": 22176,
+        "Hwnd": "0x10738",
+        "X": 5042,
+        "Y": 942,
+        "Width": 886,
+        "Height": 845,
+        "MonitorIndex": 0,
+        "MonitorDeviceName": "\\\\.\\DISPLAY1"
+      },
+      {
+        "Friendly": "TextInputHost",
+        "Title": "Windows-Eingabeerfahrung",
+        "Process": "TextInputHost",
+        "PID": 20220,
+        "Hwnd": "0x3007a",
+        "X": 0,
+        "Y": 0,
+        "Width": 2560,
+        "Height": 1440,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "WindowsTerminal",
+        "Title": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+        "Process": "WindowsTerminal",
+        "PID": 11608,
+        "Hwnd": "0x200ca",
+        "X": 0,
+        "Y": 1412,
+        "Width": 160,
+        "Height": 28,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      }
+    ]
+  },
+  "home": {
+    "Captured": "2025-12-19T08:35:12",
+    "MonitorCount": 2,
+    "Monitors": [
+      {
+        "Index": 0,
+        "DeviceName": "\\\\.\\DISPLAY1",
+        "Bounds": {
+          "Height": 864,
+          "Y": 858,
+          "X": 3840,
+          "Width": 1536
+        },
+        "WorkingArea": {
+          "Height": 864,
+          "Y": 858,
+          "X": 3840,
+          "Width": 1536
+        },
+        "Windows": [
+          {
+            "Friendly": "M365Copilot",
+            "Title": "Microsoft 365 Copilot",
+            "Process": "M365Copilot",
+            "PID": 25092,
+            "Hwnd": "0x108a8",
+            "X": -32000,
+            "Y": -32000,
+            "Width": 160,
+            "Height": 28,
+            "MonitorIndex": 0,
+            "MonitorDeviceName": "\\\\.\\DISPLAY1"
+          },
+          {
+            "Friendly": "Microsoft Teams",
+            "Title": "Chat | Bernhard Landbrecht | Microsoft Teams",
+            "Process": "ms-teams",
+            "PID": 20988,
+            "Hwnd": "0x305fc",
+            "X": 3846,
+            "Y": 871,
+            "Width": 1275,
+            "Height": 845,
+            "MonitorIndex": 0,
+            "MonitorDeviceName": "\\\\.\\DISPLAY1"
+          },
+          {
+            "Friendly": "PRTG Desktop",
+            "Title": "Rechenzentrum (Kunden) - PRTG Desktop",
+            "Process": "prtgdesktop",
+            "PID": 21600,
+            "Hwnd": "0x107ae",
+            "X": 5122,
+            "Y": 871,
+            "Width": 886,
+            "Height": 845,
+            "MonitorIndex": 0,
+            "MonitorDeviceName": "\\\\.\\DISPLAY1"
+          }
+        ]
+      },
+      {
+        "Index": 1,
+        "DeviceName": "\\\\.\\DISPLAY2",
+        "Bounds": {
+          "Height": 1600,
+          "Y": 0,
+          "X": 0,
+          "Width": 3840
+        },
+        "WorkingArea": {
+          "Height": 1552,
+          "Y": 0,
+          "X": 0,
+          "Width": 3840
+        },
+        "Windows": [
+          {
+            "Friendly": "Antigravity",
+            "Title": "Scripts - Antigravity - StartMyDay.ps1",
+            "Process": "Antigravity",
+            "PID": 5184,
+            "Hwnd": "0x50abe",
+            "X": 1067,
+            "Y": 128,
+            "Width": 1559,
+            "Height": 1236,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "Windows App",
+            "Title": "Einstellungen",
+            "Process": "ApplicationFrameHost",
+            "PID": 12264,
+            "Hwnd": "0x5045e",
+            "X": -8,
+            "Y": -8,
+            "Width": 3856,
+            "Height": 1568,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "AuftragCHSQL",
+            "Title": "Auftrag - SLYNET AG, SLYNET AG [001] - [Leistungen erfassen]",
+            "Process": "AuftragCHSQL",
+            "PID": 18452,
+            "Hwnd": "0x60146",
+            "X": 2888,
+            "Y": 16,
+            "Width": 936,
+            "Height": 1520,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "Microsoft.CmdPal.UI",
+            "Title": "Befehlspalette",
+            "Process": "Microsoft.CmdPal.UI",
+            "PID": 14004,
+            "Hwnd": "0x2050e",
+            "X": 1520,
+            "Y": 536,
+            "Width": 800,
+            "Height": 480,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "Edge",
+            "Title": "Startpage - Private Search Engine. No Tracking. No Search History. und 1 weitere Seite - Geschäftlich – Microsoft​ Edge",
+            "Process": "msedge",
+            "PID": 15424,
+            "Hwnd": "0x90ac6",
+            "X": 9,
+            "Y": 16,
+            "Width": 950,
+            "Height": 1527,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "Remote Desktop Manager",
+            "Title": "Remote Desktop Manager [Microsoft 365 - Admin Portal]",
+            "Process": "RemoteDesktopManager",
+            "PID": 26324,
+            "Hwnd": "0x20c00",
+            "X": 968,
+            "Y": 16,
+            "Width": 1904,
+            "Height": 1520,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "SystemSettings",
+            "Title": "Einstellungen",
+            "Process": "SystemSettings",
+            "PID": 10652,
+            "Hwnd": "0x30978",
+            "X": 0,
+            "Y": 8,
+            "Width": 3840,
+            "Height": 1552,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          },
+          {
+            "Friendly": "TextInputHost",
+            "Title": "Windows-Eingabeerfahrung",
+            "Process": "TextInputHost",
+            "PID": 17808,
+            "Hwnd": "0x204ac",
+            "X": 0,
+            "Y": 0,
+            "Width": 3840,
+            "Height": 1600,
+            "MonitorIndex": 1,
+            "MonitorDeviceName": "\\\\.\\DISPLAY2"
+          }
+        ]
+      }
+    ],
+    "WindowsFlat": [
+      {
+        "Friendly": "Antigravity",
+        "Title": "Scripts - Antigravity - StartMyDay.ps1",
+        "Process": "Antigravity",
+        "PID": 5184,
+        "Hwnd": "0x50abe",
+        "X": 1067,
+        "Y": 128,
+        "Width": 1559,
+        "Height": 1236,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "Windows App",
+        "Title": "Einstellungen",
+        "Process": "ApplicationFrameHost",
+        "PID": 12264,
+        "Hwnd": "0x5045e",
+        "X": -8,
+        "Y": -8,
+        "Width": 3856,
+        "Height": 1568,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "AuftragCHSQL",
+        "Title": "Auftrag - SLYNET AG, SLYNET AG [001] - [Leistungen erfassen]",
+        "Process": "AuftragCHSQL",
+        "PID": 18452,
+        "Hwnd": "0x60146",
+        "X": 2888,
+        "Y": 16,
+        "Width": 936,
+        "Height": 1520,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "M365Copilot",
+        "Title": "Microsoft 365 Copilot",
+        "Process": "M365Copilot",
+        "PID": 25092,
+        "Hwnd": "0x108a8",
+        "X": -32000,
+        "Y": -32000,
+        "Width": 160,
+        "Height": 28,
+        "MonitorIndex": 0,
+        "MonitorDeviceName": "\\\\.\\DISPLAY1"
+      },
+      {
+        "Friendly": "Microsoft.CmdPal.UI",
+        "Title": "Befehlspalette",
+        "Process": "Microsoft.CmdPal.UI",
+        "PID": 14004,
+        "Hwnd": "0x2050e",
+        "X": 1520,
+        "Y": 536,
+        "Width": 800,
+        "Height": 480,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "Microsoft Teams",
+        "Title": "Chat | Bernhard Landbrecht | Microsoft Teams",
+        "Process": "ms-teams",
+        "PID": 20988,
+        "Hwnd": "0x305fc",
+        "X": 3846,
+        "Y": 871,
+        "Width": 1275,
+        "Height": 845,
+        "MonitorIndex": 0,
+        "MonitorDeviceName": "\\\\.\\DISPLAY1"
+      },
+      {
+        "Friendly": "Edge",
+        "Title": "Startpage - Private Search Engine. No Tracking. No Search History. und 1 weitere Seite - Geschäftlich – Microsoft​ Edge",
+        "Process": "msedge",
+        "PID": 15424,
+        "Hwnd": "0x90ac6",
+        "X": 9,
+        "Y": 16,
+        "Width": 950,
+        "Height": 1527,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "PRTG Desktop",
+        "Title": "Rechenzentrum (Kunden) - PRTG Desktop",
+        "Process": "prtgdesktop",
+        "PID": 21600,
+        "Hwnd": "0x107ae",
+        "X": 5122,
+        "Y": 871,
+        "Width": 886,
+        "Height": 845,
+        "MonitorIndex": 0,
+        "MonitorDeviceName": "\\\\.\\DISPLAY1"
+      },
+      {
+        "Friendly": "Remote Desktop Manager",
+        "Title": "Remote Desktop Manager [Microsoft 365 - Admin Portal]",
+        "Process": "RemoteDesktopManager",
+        "PID": 26324,
+        "Hwnd": "0x20c00",
+        "X": 968,
+        "Y": 16,
+        "Width": 1904,
+        "Height": 1520,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "SystemSettings",
+        "Title": "Einstellungen",
+        "Process": "SystemSettings",
+        "PID": 10652,
+        "Hwnd": "0x30978",
+        "X": 0,
+        "Y": 8,
+        "Width": 3840,
+        "Height": 1552,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      },
+      {
+        "Friendly": "TextInputHost",
+        "Title": "Windows-Eingabeerfahrung",
+        "Process": "TextInputHost",
+        "PID": 17808,
+        "Hwnd": "0x204ac",
+        "X": 0,
+        "Y": 0,
+        "Width": 3840,
+        "Height": 1600,
+        "MonitorIndex": 1,
+        "MonitorDeviceName": "\\\\.\\DISPLAY2"
+      }
+    ]
+  }
+}

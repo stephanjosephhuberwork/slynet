@@ -1,0 +1,164 @@
+{
+  "office": {
+    "Apps": [
+      "outlook /select outlook:calendar",
+      "C:\\Program Files (x86)\\SelectLineSQL\\AuftragCHSQL.exe",
+      "\"C:\\Program Files\\Paessler\\PRTG Desktop\\prtgdesktop.exe\"",
+      "explorer shell:AppsFolder\\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe!Microsoft.MicrosoftOfficeHub",
+      "msteams:",
+      "msedge",
+      "notepad++",
+      "\"C:\\Program Files\\ksnip\\ksnip.exe\"",
+      "RemoteDesktopManager"
+    ],
+    "Remote Desktop Manager": {
+      "MonitorIndex": 1,
+      "Height": 1408,
+      "Width": 2576,
+      "Y": -8,
+      "X": -8
+    },
+    "Edge": {
+      "MonitorIndex": 2,
+      "Height": 1415,
+      "Width": 1763,
+      "Y": 16,
+      "X": -1772
+    },
+    "AuftragCHSQL": {
+      "MonitorIndex": 3,
+      "Height": 936,
+      "Width": 1168,
+      "Y": 16,
+      "X": 2576
+    },
+    "M365Copilot": {
+      "MonitorIndex": 2,
+      "Height": 678,
+      "Width": 775,
+      "Y": 345,
+      "X": -2550
+    },
+    "Notepad++": {
+      "MonitorIndex": 2,
+      "Height": 320,
+      "Width": 777,
+      "Y": 16,
+      "X": -2551
+    },
+    "PRTG Desktop": {
+      "MonitorIndex": 0,
+      "Height": 845,
+      "Width": 886,
+      "Y": 942,
+      "X": 5042
+    },
+    "Microsoft Teams": {
+      "MonitorIndex": 0,
+      "Height": 845,
+      "Width": 1275,
+      "Y": 942,
+      "X": 3766
+    },
+    "Outlook": {
+      "MonitorIndex": 3,
+      "Height": 943,
+      "Width": 1182,
+      "Y": 968,
+      "X": 2569
+    },
+    "OutlookReminder": {
+      "MonitorIndex": 2,
+      "Height": 320,
+      "Width": 777,
+      "Y": 16,
+      "X": -2551,
+      "TitleMatch": "*Erinnerung*",
+      "Optional": true
+    },
+    "ksnip": {
+      "MonitorIndex": 2,
+      "Height": 398,
+      "Width": 777,
+      "Y": 1033,
+      "X": -2551
+    }
+  },
+  "home": {
+    "Apps": [
+      "outlook /select outlook:calendar",
+      "C:\\Program Files (x86)\\SelectLineSQL\\AuftragCHSQL.exe",
+      "\"C:\\Program Files\\Paessler\\PRTG Desktop\\prtgdesktop.exe\"",
+      "explorer shell:AppsFolder\\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe!Microsoft.MicrosoftOfficeHub",
+      "msteams:",
+      "msedge",
+      "notepad++",
+      "\"C:\\Program Files\\ksnip\\ksnip.exe\"",
+      "RemoteDesktopManager"
+    ],
+    "Microsoft Teams": {
+      "Height": 845,
+      "Y": 871,
+      "X": 3846,
+      "Width": 1275,
+      "MonitorIndex": 0
+    },
+    "PRTG Desktop": {
+      "Height": 845,
+      "Y": 871,
+      "X": 5122,
+      "Width": 886,
+      "MonitorIndex": 0
+    },
+    "Edge": {
+      "Height": 1527,
+      "Y": 16,
+      "X": 9,
+      "Width": 950,
+      "MonitorIndex": 1
+    },
+    "M365Copilot": {
+      "Height": 28,
+      "Y": -32000,
+      "X": -32000,
+      "Width": 160,
+      "MonitorIndex": 0
+    },
+    "AuftragCHSQL": {
+      "Height": 1520,
+      "Y": 16,
+      "X": 2888,
+      "Width": 936,
+      "MonitorIndex": 1
+    },
+    "Remote Desktop Manager": {
+      "Height": 1520,
+      "Y": 16,
+      "X": 968,
+      "Width": 1904,
+      "MonitorIndex": 1
+    }
+  },
+  "mobile": {
+    "Apps": [
+      "outlook",
+      "msteams:",
+      "msedge",
+      "notepad++"
+    ],
+    "Microsoft Teams": {
+      "Height": 800,
+      "Y": 10,
+      "X": 10,
+      "Width": 1000,
+      "MonitorIndex": 0
+    },
+    "Edge": {
+      "Height": 800,
+      "Y": 10,
+      "X": 10,
+      "Width": 1000,
+      "MonitorIndex": 0
+    }
+  }
+}

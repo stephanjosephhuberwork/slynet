@@ -1,0 +1,10 @@
+Archive/
+Projects/SlyInstaller Stick/
+*.iso
+*.wim
+*.cab
+*.msu
+*.msi
+*.exe
+*.dll
+*.tmp

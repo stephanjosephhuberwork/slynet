@@ -1,0 +1,1 @@
+﻿Add-AppPackage -Path "C:\temp\Transfer\Repository\Notepad ++\notepad_1.0.0.0_x64__g4shcy7gr3nkc.msix"

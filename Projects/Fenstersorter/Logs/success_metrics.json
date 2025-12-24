@@ -1,0 +1,655 @@
+{
+  "Config": {
+    "LastOptimization": null,
+    "OptimizationCount": 0,
+    "MinSuccessRate": 0.9,
+    "MinRunsBeforeOptimization": 3
+  },
+  "History": {
+    "2025-12-11": [
+      {
+        "SuccessRate": 0.7,
+        "Timestamp": "2025-12-11 08:01:37",
+        "Windows": [
+          {
+            "Name": "Remote Desktop Manager",
+            "LoadTime": 60.2135845,
+            "Success": true
+          },
+          {
+            "Name": "Edge",
+            "LoadTime": 0.2230645,
+            "Success": true
+          },
+          {
+            "Name": "AuftragCHSQL",
+            "LoadTime": 0,
+            "Success": false
+          },
+          {
+            "Name": "M365Copilot",
+            "LoadTime": 0.014444,
+            "Success": true
+          },
+          {
+            "Name": "Notepad++",
+            "LoadTime": 0.0192379,
+            "Success": true
+          },
+          {
+            "Name": "PRTG Desktop",
+            "LoadTime": 0,
+            "Success": false
+          },
+          {
+            "Name": "Microsoft Teams",
+            "LoadTime": 0.0236842,
+            "Success": true
+          },
+          {
+            "Name": "Outlook",
+            "LoadTime": 0.0222514,
+            "Success": true
+          },
+          {
+            "Name": "OutlookReminder",
+            "LoadTime": 60.007934,
+            "Success": true
+          },
+          {
+            "Name": "ksnip",
+            "LoadTime": 0,
+            "Success": false
+          }
+        ],
+        "TotalStartTime": 108,
+        "EnvType": "office"
+      }
+    ],
+    "2025-12-15": [
+      {
+        "TotalStartTime": 89,
+        "EnvType": "office",
+        "Timestamp": "2025-12-15 12:47:23",
+        "Windows": [
+          {
+            "LoadTime": 0.8399291,
+            "Name": "Remote Desktop Manager",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.1171859,
+            "Name": "Edge",
+            "Success": true
+          },
+          {
+            "LoadTime": 30.041400199999998,
+            "Name": "AuftragCHSQL",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.0193381,
+            "Name": "M365Copilot",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.0190646,
+            "Name": "Notepad++",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.0176628,
+            "Name": "PRTG Desktop",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.017569,
+            "Name": "Microsoft Teams",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.1525346,
+            "Name": "Outlook",
+            "Success": true
+          },
+          {
+            "LoadTime": 30.1171243,
+            "Name": "OutlookReminder",
+            "Success": true
+          },
+          {
+            "LoadTime": 0.0219347,
+            "Name": "ksnip",
+            "Success": true
+          }
+        ],
+        "SuccessRate": 1.0
+      }
+    ],
+    "2025-12-16": [
+      {
+        "EnvType": "office",
+        "Timestamp": "2025-12-16 07:46:03",
+        "SuccessRate": 1.0,
+        "TotalStartTime": 112,
+        "Windows": [
+          {
+            "Name": "Remote Desktop Manager",
+            "LoadTime": 30.422954,
+            "Success": true
+          },
+          {
+            "Name": "Edge",
+            "LoadTime": 0.7981983,
+            "Success": true
+          },
+          {
+            "Name": "AuftragCHSQL",
+            "LoadTime": 30.0531347,
+            "Success": true
+          },
+          {
+            "Name": "M365Copilot",
+            "LoadTime": 0.0196,
+            "Success": true
+          },
+          {
+            "Name": "Notepad++",
+            "LoadTime": 0.0774321,
+            "Success": true
+          },
+          {
+            "Name": "PRTG Desktop",
+            "LoadTime": 0.0252045,
+            "Success": true
+          },
+          {
+            "Name": "Microsoft Teams",
+            "LoadTime": 0.0225742,
+            "Success": true
+          },
+          {
+            "Name": "Outlook",
+            "LoadTime": 0.1651279,
+            "Success": true
+          },
+          {
+            "Name": "OutlookReminder",
+            "LoadTime": 0.1397323,
+            "Success": true
+          },
+          {
+            "Name": "ksnip",
+            "LoadTime": 0.0236667,
+            "Success": true
+          }
+        ]
+      },
+      {
+        "TotalStartTime": 108,
+        "Windows": [
+          {
+            "Success": true,
+            "LoadTime": 41.798092499999996,
+            "Name": "Remote Desktop Manager"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0834528,
+            "Name": "Edge"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0381207,
+            "Name": "AuftragCHSQL"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.013372,
+            "Name": "M365Copilot"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0127858,
+            "Name": "Notepad++"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.016558,
+            "Name": "PRTG Desktop"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0234053,
+            "Name": "Microsoft Teams"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0120276,
+            "Name": "Outlook"
+          },
+          {
+            "Success": true,
+            "LoadTime": 30.2058234,
+            "Name": "OutlookReminder"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0162998,
+            "Name": "ksnip"
+          }
+        ],
+        "EnvType": "office",
+        "SuccessRate": 1.0,
+        "Timestamp": "2025-12-16 10:55:54"
+      }
+    ],
+    "2025-12-17": [
+      {
+        "EnvType": "office",
+        "Windows": [
+          {
+            "Success": true,
+            "LoadTime": 31.171729,
+            "Name": "Remote Desktop Manager"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.181503,
+            "Name": "Edge"
+          },
+          {
+            "Success": true,
+            "LoadTime": 30.0360157,
+            "Name": "AuftragCHSQL"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0555288,
+            "Name": "M365Copilot"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0185235,
+            "Name": "Notepad++"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0214361,
+            "Name": "PRTG Desktop"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0238787,
+            "Name": "Microsoft Teams"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0979789,
+            "Name": "Outlook"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.1183295,
+            "Name": "OutlookReminder"
+          },
+          {
+            "Success": true,
+            "LoadTime": 0.0259336,
+            "Name": "ksnip"
+          }
+        ],
+        "SuccessRate": 1.0,
+        "TotalStartTime": 118,
+        "Timestamp": "2025-12-17 10:40:19"
+      }
+    ],
+    "2025-12-18": [
+      {
+        "Timestamp": "2025-12-18 13:14:38",
+        "EnvType": "office",
+        "Windows": [
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "Remote Desktop Manager"
+          },
+          {
+            "LoadTime": 0.3754972,
+            "Success": true,
+            "Name": "Edge"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "AuftragCHSQL"
+          },
+          {
+            "LoadTime": 0.0289283,
+            "Success": true,
+            "Name": "M365Copilot"
+          },
+          {
+            "LoadTime": 0.0117019,
+            "Success": true,
+            "Name": "Notepad++"
+          },
+          {
+            "LoadTime": 0.0180818,
+            "Success": true,
+            "Name": "PRTG Desktop"
+          },
+          {
+            "LoadTime": 0.0131143,
+            "Success": true,
+            "Name": "Microsoft Teams"
+          },
+          {
+            "LoadTime": 0.0192421,
+            "Success": true,
+            "Name": "Outlook"
+          },
+          {
+            "LoadTime": 0.0957475,
+            "Success": true,
+            "Name": "OutlookReminder"
+          },
+          {
+            "LoadTime": 0.091775,
+            "Success": true,
+            "Name": "ksnip"
+          }
+        ],
+        "SuccessRate": 0.8,
+        "TotalStartTime": 132
+      }
+    ],
+    "2025-12-22": [
+      {
+        "Timestamp": "2025-12-22 13:32:31",
+        "TotalStartTime": 506,
+        "Windows": [
+          {
+            "LoadTime": 0.6673244,
+            "Success": true,
+            "Name": "Remote Desktop Manager"
+          },
+          {
+            "LoadTime": 0.0517037,
+            "Success": true,
+            "Name": "Edge"
+          },
+          {
+            "LoadTime": 0.0388029,
+            "Success": true,
+            "Name": "AuftragCHSQL"
+          },
+          {
+            "LoadTime": 0.0178249,
+            "Success": true,
+            "Name": "M365Copilot"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "Notepad++"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "PRTG Desktop"
+          },
+          {
+            "LoadTime": 0.0136627,
+            "Success": true,
+            "Name": "Microsoft Teams"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "Outlook"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "OutlookReminder"
+          },
+          {
+            "LoadTime": 0,
+            "Success": false,
+            "Name": "ksnip"
+          }
+        ],
+        "EnvType": "office",
+        "SuccessRate": 0.5
+      }
+    ],
+    "2025-12-24": [
+      {
+        "Windows": [
+          {
+            "Success": true,
+            "Name": "Remote Desktop Manager",
+            "LoadTime": 0.2388103
+          },
+          {
+            "Success": true,
+            "Name": "Edge",
+            "LoadTime": 0.0633459
+          },
+          {
+            "Success": true,
+            "Name": "AuftragCHSQL",
+            "LoadTime": 0.3948024
+          },
+          {
+            "Success": true,
+            "Name": "M365Copilot",
+            "LoadTime": 0.0429339
+          },
+          {
+            "Success": false,
+            "Name": "Notepad++",
+            "LoadTime": 0
+          },
+          {
+            "Success": false,
+            "Name": "PRTG Desktop",
+            "LoadTime": 0
+          },
+          {
+            "Success": true,
+            "Name": "Microsoft Teams",
+            "LoadTime": 0.0138831
+          },
+          {
+            "Success": false,
+            "Name": "Outlook",
+            "LoadTime": 0
+          },
+          {
+            "Success": false,
+            "Name": "OutlookReminder",
+            "LoadTime": 0
+          },
+          {
+            "Success": false,
+            "Name": "ksnip",
+            "LoadTime": 0
+          }
+        ],
+        "TotalStartTime": 485,
+        "EnvType": "office",
+        "Timestamp": "2025-12-24 07:14:32",
+        "SuccessRate": 0.5
+      }
+    ]
+  },
+  "WindowStats": {
+    "Remote Desktop Manager": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-18 13:14:38",
+      "AvgLoadTime": 23.621774828571432,
+      "FailCount": 1,
+      "LastSuccess": "2025-12-24 07:14:32",
+      "SuccessCount": 7,
+      "LoadTimes": [
+        60.2135845,
+        0.8399291,
+        30.422954,
+        41.798092499999996,
+        31.171729,
+        0.6673244,
+        0.2388103
+      ]
+    },
+    "Edge": {
+      "TotalAttempts": 8,
+      "LastFail": null,
+      "AvgLoadTime": 0.23674391250000001,
+      "FailCount": 0,
+      "LastSuccess": "2025-12-24 07:14:32",
+      "SuccessCount": 8,
+      "LoadTimes": [
+        0.2230645,
+        0.1171859,
+        0.7981983,
+        0.0834528,
+        0.181503,
+        0.3754972,
+        0.0517037,
+        0.0633459
+      ]
+    },
+    "AuftragCHSQL": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-18 13:14:38",
+      "AvgLoadTime": 15.100379433333332,
+      "FailCount": 2,
+      "LastSuccess": "2025-12-24 07:14:32",
+      "SuccessCount": 6,
+      "LoadTimes": [
+        30.041400199999998,
+        30.0531347,
+        0.0381207,
+        30.0360157,
+        0.0388029,
+        0.3948024
+      ]
+    },
+    "M365Copilot": {
+      "TotalAttempts": 8,
+      "LastFail": null,
+      "AvgLoadTime": 0.02649625,
+      "FailCount": 0,
+      "LastSuccess": "2025-12-24 07:14:32",
+      "SuccessCount": 8,
+      "LoadTimes": [
+        0.014444,
+        0.0193381,
+        0.0196,
+        0.013372,
+        0.0555288,
+        0.0289283,
+        0.0178249,
+        0.0429339
+      ]
+    },
+    "Notepad++": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-24 07:14:32",
+      "AvgLoadTime": 0.02645763333333333,
+      "FailCount": 2,
+      "LastSuccess": "2025-12-18 13:14:38",
+      "SuccessCount": 6,
+      "LoadTimes": [
+        0.0192379,
+        0.0190646,
+        0.0774321,
+        0.0127858,
+        0.0185235,
+        0.0117019
+      ]
+    },
+    "PRTG Desktop": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-24 07:14:32",
+      "AvgLoadTime": 0.01978864,
+      "FailCount": 3,
+      "LastSuccess": "2025-12-18 13:14:38",
+      "SuccessCount": 5,
+      "LoadTimes": [
+        0.0176628,
+        0.0252045,
+        0.016558,
+        0.0214361,
+        0.0180818
+      ]
+    },
+    "Microsoft Teams": {
+      "TotalAttempts": 8,
+      "LastFail": null,
+      "AvgLoadTime": 0.018971437500000004,
+      "FailCount": 0,
+      "LastSuccess": "2025-12-24 07:14:32",
+      "SuccessCount": 8,
+      "LoadTimes": [
+        0.0236842,
+        0.017569,
+        0.0225742,
+        0.0234053,
+        0.0238787,
+        0.0131143,
+        0.0136627,
+        0.0138831
+      ]
+    },
+    "Outlook": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-24 07:14:32",
+      "AvgLoadTime": 0.07819374999999999,
+      "FailCount": 2,
+      "LastSuccess": "2025-12-18 13:14:38",
+      "SuccessCount": 6,
+      "LoadTimes": [
+        0.0222514,
+        0.1525346,
+        0.1651279,
+        0.0120276,
+        0.0979789,
+        0.0192421
+      ]
+    },
+    "OutlookReminder": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-24 07:14:32",
+      "AvgLoadTime": 20.114115166666668,
+      "FailCount": 2,
+      "LastSuccess": "2025-12-18 13:14:38",
+      "SuccessCount": 6,
+      "LoadTimes": [
+        60.007934,
+        30.1171243,
+        0.1397323,
+        30.2058234,
+        0.1183295,
+        0.0957475
+      ]
+    },
+    "ksnip": {
+      "TotalAttempts": 8,
+      "LastFail": "2025-12-24 07:14:32",
+      "AvgLoadTime": 0.035921959999999996,
+      "FailCount": 3,
+      "LastSuccess": "2025-12-18 13:14:38",
+      "SuccessCount": 5,
+      "LoadTimes": [
+        0.0219347,
+        0.0236667,
+        0.0162998,
+        0.0259336,
+        0.091775
+      ]
+    }
+  }
+}

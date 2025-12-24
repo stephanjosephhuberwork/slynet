@@ -1,0 +1,57 @@
+[2025-12-10 09:03:10] Fehlende Fenster:
+
+Name         Reason
+----         ------
+AuftragCHSQL NotFound
+PRTG Desktop NotFound
+ksnip        NotFound
+
+
+[2025-12-11 08:01:35] Fehlende Fenster:
+
+Name         Reason
+----         ------
+AuftragCHSQL NotFound
+PRTG Desktop NotFound
+ksnip        NotFound
+
+
+[2025-12-11 09:58:53] Fehlende Fenster:
+
+Name            Reason  
+----            ------  
+OutlookReminder NotFound
+
+
+
+[2025-12-18 13:14:32] Fehlende Fenster:
+
+Name                   Reason
+----                   ------
+Remote Desktop Manager NotFound
+AuftragCHSQL           NotFound
+
+
+[2025-12-22 13:27:29] Fehlende Fenster:
+
+Name         Reason
+----         ------
+Notepad++    NotFound
+PRTG Desktop NotFound
+Outlook      NotFound
+ksnip        NotFound
+
+
+[2025-12-22 13:32:30] TIMEOUT: Validierung nach 301 Sekunden abgebrochen. Fenster-Layout nicht vollständig korrekt.
+[2025-12-24 07:09:29] Fehlende Fenster:
+
+Name         Reason
+----         ------
+Notepad++    NotFound
+PRTG Desktop NotFound
+Outlook      NotFound
+ksnip        NotFound
+
+
+[2025-12-24 07:14:31] TIMEOUT: Validierung nach 302 Sekunden abgebrochen. Fenster-Layout nicht vollständig korrekt.
+[2025-12-24 07:34:10] TIMEOUT: Validierung nach 301 Sekunden abgebrochen. Fenster-Layout nicht vollstÃ¤ndig korrekt.
